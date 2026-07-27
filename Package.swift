@@ -3,7 +3,7 @@
 import PackageDescription
 import Foundation
 
-let coreVersion = Version("14.13.1-xcode26-fix")
+let coreVersion = Version("14.13.1-xcode27-fix")
 let cocoaVersion = Version("10.54.1")
 
 #if compiler(>=6)
